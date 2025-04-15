@@ -11,3 +11,8 @@
 We use [BrowserStack](https://www.browserstack.com/) to run our test suite on different browsers and platforms automatically.
 BrowserStack has kindly renewed its support to BrowserAudit until January 2026.
 
+
+## 15/04/25 Q1 Test analysis
+
+We have analysed test results for the first 3 months of 2025, see dedicated wiki page.
+
