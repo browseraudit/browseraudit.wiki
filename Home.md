@@ -16,3 +16,8 @@ BrowserStack has kindly renewed its support to BrowserAudit until January 2026.
 
 We have analysed test results for the first 3 months of 2025, see dedicated wiki page.
 
+
+## 05/06/25 BrowserAudit containerised
+
+BrowserAudit now is fully containerised with Docker, so it is easy to run a local deployment for development and testing. Coming soon on GitHub... 
+
