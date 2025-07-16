@@ -21,3 +21,8 @@ We have analysed test results for the first 3 months of 2025, see dedicated wiki
 
 BrowserAudit now is fully containerised with Docker, so it is easy to run a local deployment for development and testing. Coming soon on GitHub... 
 
+
+## 16/07/25 Q2 Test analysis
+
+We have analysed test results for months 4-6 of 2025, see dedicated wiki page.
+
