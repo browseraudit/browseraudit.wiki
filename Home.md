@@ -27,7 +27,7 @@ BrowserAudit now is fully containerised with Docker, so it is easy to run a loca
 We have analysed test results for months 4-6 of 2025, see dedicated wiki page.
 
 
-## 08/08/25 Massive GitHub update
+## 08/08/25 One Big Beautiful BrowserAudit Update landed on GitHub
 
 Today is an important day for BrowserAudit: we have finally cleaned up and updated the public GitHub repo.
 You will find substantial improvements compared to the previous version:
