@@ -26,3 +26,21 @@ BrowserAudit now is fully containerised with Docker, so it is easy to run a loca
 
 We have analysed test results for months 4-6 of 2025, see dedicated wiki page.
 
+
+## 08/08/25 Massive GitHub update
+
+Today is an important day for BrowserAudit: we have finally cleaned up and updated the public GitHub repo.
+You will find substantial improvements compared to the previous version:
+- The code base has been revised and refactored to enhance maintainability and further development.
+- The web application, the web server, memcached and the database now run in Docker containers, making it straightworward to deploy BrowerAudit locally for development and testing.
+- The test suite has been debugged and extedend:
+  - New tests covering also CSP 3 and more, including fetures of`X-Frame-Options`, `referrer-policy`, `Access-Control-Allow-Credentials`, `frame-ancestors`, `form-action`, `report-to`, `worker-src`.
+  - Re-assessment of categorisation of tests as `warning` or `critical` to be in line with current pracitces, such as the deprecation of `document.domain`.
+  - Deprecation of obsolete tests (retained in testsuite for reference, but no longer executed).
+  - Bug fixes.
+  - Improved test descriptions.
+- Browseraudit now offers an [analytics](https://browseraudit.com/analytic) endpoint to see live statistics, and download anonymised test data for further analyis.
+  - See charts of monthly test runs and critical failures, find out what user agents fail more often, and more...
+- BrowserStack testing is now automated with `python`.
+
+Go to the [repo](https://github.com/browseraudit/browseraudit/issues) to explore the changes, and start your contributions!
