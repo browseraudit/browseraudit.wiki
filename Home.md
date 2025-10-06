@@ -39,7 +39,7 @@ You will find substantial improvements compared to the previous version:
   - Deprecation of obsolete tests (retained in testsuite for reference, but no longer executed).
   - Bug fixes.
   - Improved test descriptions.
-- Browseraudit now offers an [analytics](https://browseraudit.com/analytic) endpoint to see live statistics, and download anonymised test data for further analyis.
+- Browseraudit now offers an [analytics](https://browseraudit.com/analytics) endpoint to see live statistics, and download anonymised test data for further analyis.
   - See charts of monthly test runs and critical failures, find out what user agents fail more often, and more...
 - BrowserStack testing is now automated with `python`.
 
