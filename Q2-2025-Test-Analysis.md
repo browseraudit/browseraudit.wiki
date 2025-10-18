@@ -32,7 +32,7 @@ This quarter the worst performer was Firefox 132.0 on Android 11, with 24.87% cr
 
 ### Failing test categories
 
-n Q2 2025, the hierarchy of failing test categories remained almost identical to Q1, with Response Headers and Request Headers still dominating the failure rates at ~0.25–0.30%. The overall magnitudes shifted only slightly, suggesting that the weaknesses observed earlier in the year are persistent rather than seasonal or tied to specific browser releases. Content Security Policy failures remain the third most common, with a stable 0.164% average for the quarter, indicating that enforcement of script, resource, and embedding policies continues to be an under-implemented area.
+In Q2 2025, the hierarchy of failing test categories remained almost identical to Q1, with Response Headers and Request Headers still dominating the failure rates at ~0.25–0.30%. The overall magnitudes shifted only slightly, suggesting that the weaknesses observed earlier in the year are persistent rather than seasonal or tied to specific browser releases. Content Security Policy failures remain the third most common, with a stable 0.164% average for the quarter, indicating that enforcement of script, resource, and embedding policies continues to be an under-implemented area.
 
 #### Categories with Highest % of Failing Tests (2025 Q2)
 
