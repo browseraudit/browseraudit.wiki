@@ -8,9 +8,9 @@ We start the analysis for this quarted by looking at key aggregated statistics o
 
 | month      | distinct user agents | suite executions|    pass |   warn |  crit |   skip |  pass % |   warn % |   crit % |
 |------------|----------------------|-----------------|---------|--------|-------|--------|---------|----------|----------|
-| 2025-01-01 |                  412 |             3406| 1328941 | 122229 |  2520 |  10355 | 91.4185 |      8.4082 |      0.1734 |
-| 2025-02-01 |                  434 |             3651| 1400746 | 133408 |  3983 |  11900 | 91.0677 |      8.6733 |      0.2589 |
-| 2025-03-01 |                  531 |             5045| 1959156 | 183029 |  5318 |  18912 | 91.2295 |      8.5229 |      0.2476 |
+| Jan |                  412 |             3406| 1328941 | 122229 |  2520 |  10355 | 91.4185 |      8.4082 |      0.1734 |
+| Feb |                  434 |             3651| 1400746 | 133408 |  3983 |  11900 | 91.0677 |      8.6733 |      0.2589 |
+| Mar |                  531 |             5045| 1959156 | 183029 |  5318 |  18912 | 91.2295 |      8.5229 |      0.2476 |
 | Q1         |                 1377	|            12102| 4688843	| 438666 | 11821 |  41167 | 91.2345 |      8.5355 |  	  0.2300 |
 
 We can see that the % figures are fairly stable, with very low (significantly less than 1%) critical failures. We note a significant further dip in January, with corresponding increase in pass and warning rates. There is not apparent reason for the dip, we assume it is just part of the variability.
