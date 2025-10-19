@@ -75,7 +75,7 @@ In Q1 2025, the execution volume data shows a clear dominance of mainstream, up-
 
 In contrast, the highest failure-rate list, restricted to browsers with at least 1000 executed tests, features a very different set of browsers. PrivacyBrowser 1.0 tops the list at 0.807%, well above the rest. The remaining entries, all between 0.301% and 0.322%, include older or less common engines such as monoclesbrowser, Basilisk, and Chrome Webview, as well as Chrome 121.0.0.0 on Windows 10. While these percentages are small in absolute terms, they still represent consistent gaps across hundreds of individual test cases. This indicates that, for these platforms, certain security standards are systematically under-implemented compared to the mainstream browsers dominating execution counts.
 
-#### Browser/OS/Platform Combinations with Highest % Failure Rates (≥1000 samples)
+#### Browser/OS/Platform Combinations with Highest % Failure Rates (≥100 samples)
 
 | Browser & Version                     | OS         | Platform | Failure Rate (%) |
 |----------------------------------------|------------|----------|------------------|
