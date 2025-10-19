@@ -44,3 +44,7 @@ You will find substantial improvements compared to the previous version:
 - BrowserStack testing is now automated with `python`.
 
 Go to the [repo](https://github.com/browseraudit/browseraudit/issues) to explore the changes, and start your contributions!
+
+
+## 19/10/25 Q3 Test analysis
+We have analysed test results for months 7-9 of 2025, see dedicated wiki page.
