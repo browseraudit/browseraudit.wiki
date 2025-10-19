@@ -8,9 +8,9 @@ We start the analysis for this quarted by looking at key aggregated statistics o
 
 | month      |   distinct user agents | suite executions|     pass |   warn |   crit |   skip |   pass % |   warn % |   crit % |
 |------------|------------------------|-----------------|---------|--------|--------|--------|-------------|-------------|-------------|
-| 2025-04-01 |                    421 | 3586 | 1389980 | 126563 |   2413 |  14706 |     91.5089 |      8.3322 |      0.1589 |
-| 2025-05-01 |                    465 | 3756 | 1469274 | 134005 |   2792 |  11138 |     91.4825 |      8.3437 |      0.1738 |
-| 2025-06-01 |                    402 | 3203 | 1251386 | 114611 |   2189 |   9308 |     91.4631 |      8.3769 |      0.16   |
+| Apr |                    421 | 3586 | 1389980 | 126563 |   2413 |  14706 |     91.5089 |      8.3322 |      0.1589 |
+| May |                    465 | 3756 | 1469274 | 134005 |   2792 |  11138 |     91.4825 |      8.3437 |      0.1738 |
+| Jun |                    402 | 3203 | 1251386 | 114611 |   2189 |   9308 |     91.4631 |      8.3769 |      0.16   |
 | Q2         |                   1288 | 10545 | 4110640 | 375179 |   7394 |  35152 |     91.4855 |	    8.3499 |	    0.1646 |
 
 The % figures are very stable, even more than in Q1, with a lower rate of critical failures each month. We suspect that this may be dominated by fewer visits by in-development browsers that can trigger ~100 critical failure per suite execution, as observed more frequently in Q1.
