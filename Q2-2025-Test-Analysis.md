@@ -74,7 +74,7 @@ In Q2 2025, Chrome continues to dominate BrowserAudit usage, holding the top thr
 
 The highest failure rates are concentrated in older or niche platforms. Mobile Safari 12.1.2 on iOS 12.5.7 leads with 0.439%, likely reflecting legacy device limitations and outdated WebKit security support. Ubuntu’s Safari 60.5 and Chrome Mobile 130.0.0.0 on Android 10 both exceed 0.3%, indicating cross-platform inconsistencies in standards compliance. Modern Firefox Mobile (138.0) and an older Firefox desktop build (133.0) also appear, suggesting that even well-supported engines can show repeatable weaknesses under certain versions or OS constraints. 
 
-#### Browser/OS/Platform Combinations with Highest % Failure Rates (≥1000 samples)
+#### Browser/OS/Platform Combinations with Highest % Failure Rates (≥100 samples)
 
 | Rank | Browser & Version       | OS         | Device     | Failure % |
 | ---- | ----------------------- | ---------- | ---------- | --------- |
