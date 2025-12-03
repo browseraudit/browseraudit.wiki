@@ -39,7 +39,7 @@ You will find substantial improvements compared to the previous version:
   - Deprecation of obsolete tests (retained in testsuite for reference, but no longer executed).
   - Bug fixes.
   - Improved test descriptions.
-- Browseraudit now offers an [analytics](https://browseraudit.com/analytics) endpoint to see live statistics, and download anonymised test data for further analyis.
+- BrowserAudit now offers an [analytics](https://browseraudit.com/analytics) endpoint to see live statistics, and download anonymised test data for further analyis.
   - See charts of monthly test runs and critical failures, find out what user agents fail more often, and more...
 - BrowserStack testing is now automated with `python`.
 
@@ -48,3 +48,8 @@ Go to the [repo](https://github.com/browseraudit/browseraudit/issues) to explore
 
 ## 19/10/25 Q3 Test analysis
 We have analysed test results for months 7-9 of 2025, see dedicated wiki page.
+
+
+## 02/12/25 Security Audit of BrowserAudit
+In November, [Radically Open Security](https://www.radicallyopensecurity.com/) has performed a penetration test of the BrowserAudit production website. They found two moderate security issues: an open redirector and a reflected XSS via cookie spoofing, which we have now fixed on GitHub ([bc9a717](https://github.com/browseraudit/browseraudit/commit/bc9a7171268681636fac84e304b197b57385551c), [e0ac019](https://github.com/browseraudit/browseraudit/commit/e0ac01931d6bc38f37f0b598c6269c9265e5e9c1)). The audit report also identified a number of correct low security issues, which are there by design. For example, we intentionally support obsolete TLS protocols, to be able to test old browsers, and we allow x-domain iframes so we can test desired SOP isolation properties.
+Many thanks @Vikram for his super-helpful findings!
