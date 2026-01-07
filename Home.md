@@ -56,3 +56,6 @@ Many thanks @Vikram for his super-helpful findings!
 
 ## 08/12/25 Accessibility Audit of BrowserAudit
 In October, [HAN University of Applied Sciences](https://www.hanuniversity.com/en/) has performed a usability audit of the BrowserAudit production website. They found that the *"site follows a simple layout making it easy to use and read with little accessibility issues"*. We are thankful to them for reporting 9 issues, and a list of other minor findings. We have now fixed 8 of the issues (see GitHub commit [e4485b4](https://github.com/browseraudit/browseraudit/commit/e4485b41b844cbe444a3ef65af48bf4c654030c2)) leading to a partial redesign of the GUI to: include a navigation bar; provide full support for keyboard based navigation; provide better screen-reader support; address contrast issues. We did not fix one minor issue "There is no skip button to the test", as by design we do not want users to be able to skip tests once the the suite starts running (users can disable sets of tests before the start, or pause execution and discard during testing.
+
+## 07/01/26 Renewed Support from BrowserStack
+We thank [BrowserStack](https://www.browserstack.com/) for extending their sponsorship of BrowerAudit for the 11th year, enabling us to automate testing of BrowserAudit across different browsers and platforms.
